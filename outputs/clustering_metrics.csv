@@ -1,0 +1,3 @@
+Algorithm,Silhouette Score
+K-Means (K=3),0.1689
+Hierarchical (K=3),0.1555
